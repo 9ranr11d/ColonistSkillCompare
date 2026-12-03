@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Colonist Skill Compare</name>
+  <author>9ranr11d</author>
+  <packageId>9ranr11d.ColonistSkillCompare</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+  </loadAfter>
+  <description>Compare your colonists' skills and passions at a glance.
+
+Gene assembler: a "Compare colonists" button opens a vanilla character card next to the xenogerm dialog. Pick a colonist and the card's skill bars and passion flames show what they would become if the genepacks currently selected were implanted: the level change is drawn into the bar, and lost passions show as faded red flames. Colonists are listed by how many passion flames they would lose, so you can find one who loses nothing. Existing xenogenes are replaced by an implant, endogenes stay; the preview accounts for both.
+
+Work tab: a "Colonist card" button shows the character card of the colonist you select, to help with work priorities.
+
+Nothing is changed in your game, it only calculates.
+
+Safe to add or remove mid-game.</description>
+</ModMetaData>

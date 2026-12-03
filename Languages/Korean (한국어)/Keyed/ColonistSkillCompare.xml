@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <XP_OpenCompare>정착민 비교</XP_OpenCompare>
+  <XP_WindowTitle>정착민 기술 비교</XP_WindowTitle>
+  <XP_Age20>20세 이상</XP_Age20>
+  <XP_BaselineOnly>기본인만</XP_BaselineOnly>
+  <XP_ShowExcluded>제외한 사람 보기</XP_ShowExcluded>
+  <XP_Summary>선택한 유전자: {0}</XP_Summary>
+  <XP_SummaryNone>선택한 유전자 중 기술이나 열정에 영향을 주는 것이 없습니다.</XP_SummaryNone>
+  <XP_AptAwful>최악</XP_AptAwful>
+  <XP_AptPoor>부진</XP_AptPoor>
+  <XP_AptGood>우수</XP_AptGood>
+  <XP_AptGreat>탁월</XP_AptGreat>
+  <XP_DropsPassion>열정 소실</XP_DropsPassion>
+  <XP_AddsPassion>열정 추가</XP_AddsPassion>
+  <XP_PassionOnlySkill>{0}: {1}</XP_PassionOnlySkill>
+  <XP_ColName>이름</XP_ColName>
+  <XP_ColAge>나이</XP_ColAge>
+  <XP_ColTraits>특성</XP_ColTraits>
+  <XP_ColXeno>제노타입</XP_ColXeno>
+  <XP_ColLost>열정 손실</XP_ColLost>
+  <XP_Tough>강인함</XP_Tough>
+  <XP_Nimble>날렵함</XP_Nimble>
+  <XP_ExcludeTip>이 정착민을 목록에서 제외합니다.</XP_ExcludeTip>
+  <XP_IncludeTip>이 정착민을 다시 포함합니다.</XP_IncludeTip>
+  <XP_XenogenesReplaced>기존 이종 유전자 {0}개는 교체됩니다</XP_XenogenesReplaced>
+  <XP_NameTip>클릭하면 정착민 카드에 이 사람을 보여 줍니다(작업 탭에선 선택·카메라 이동도). 머리글을 클릭하면 정렬합니다.</XP_NameTip>
+  <XP_Before>이전</XP_Before>
+  <XP_After>이후</XP_After>
+  <XP_Level>{0}레벨</XP_Level>
+  <XP_Disabled>수행 불가</XP_Disabled>
+  <XP_PassionNone>열정 없음</XP_PassionNone>
+  <XP_PassionMinor>열정</XP_PassionMinor>
+  <XP_PassionMajor>불타는 열정</XP_PassionMajor>
+  <XP_LostTip>열정이 줄어드는 기술의 수. 괄호 안은 열정이 남는 기술들의 레벨 변화 합계입니다.</XP_LostTip>
+  <XP_NoColonists>필터에 맞는 정착민이 없습니다.</XP_NoColonists>
+  <XP_Traits>특성</XP_Traits>
+  <XP_OpenSkillTable>기술 표</XP_OpenSkillTable>
+  <XP_SkillTableTitle>정착민 기술</XP_SkillTableTitle>
+  <XP_OpenCard>정착민 카드</XP_OpenCard>
+  <XP_ModName>정착민 기술 비교</XP_ModName>
+  <XP_AutoOpenCard>유전자 조립기를 열 때 정착민 비교 자동으로 열기</XP_AutoOpenCard>
+  <XP_AutoOpenCardTip>유전자 조립기 창 옆에 정착민 한 명의 캐릭터 카드를 보여 줍니다. 위 목록에서 사람을 고릅니다.</XP_AutoOpenCardTip>
+  <XP_NoCandidates>조건에 맞는 정착민이 없습니다.</XP_NoCandidates>
+  <XP_NoChanges>변화 없음</XP_NoChanges>
+  <XP_CardApplied>선택한 유전자 적용 시:</XP_CardApplied>
+  <XP_PassionsLostN>열정 손실 {0}</XP_PassionsLostN>
+  <XP_CandLabel>{0} ({1}) – 열정 손실 {2}</XP_CandLabel>
+  <XP_CardSkillTip>선택한 유전자 적용 시: 레벨 {0} → {1}, 열정 {2} → {3}</XP_CardSkillTip>
+  <XP_CardPreview>정착민 카드에 유전자 변화 표시</XP_CardPreview>
+  <XP_CardPreviewTip>카드의 기술 막대·열정 불에 이식 후 값을 그립니다. 기술 줄 모양을 바꾸는 다른 모드와 겹쳐 깨지면 끄세요. 끄면 카드는 원래 모양으로 나오고, 변화는 카드 위 열정 손실 숫자로만 봅니다.</XP_CardPreviewTip>
+  <XP_HasXenogenes>변형인자 {0}개</XP_HasXenogenes>
+</LanguageData>

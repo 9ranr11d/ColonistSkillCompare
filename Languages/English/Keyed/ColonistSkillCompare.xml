@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <XP_OpenCompare>Compare colonists</XP_OpenCompare>
+  <XP_WindowTitle>Colonist skill comparison</XP_WindowTitle>
+  <XP_Age20>Age 20+</XP_Age20>
+  <XP_BaselineOnly>Baseliners only</XP_BaselineOnly>
+  <XP_ShowExcluded>Show excluded</XP_ShowExcluded>
+  <XP_Summary>Selected genes: {0}</XP_Summary>
+  <XP_SummaryNone>No selected genes affect skills or passions.</XP_SummaryNone>
+  <XP_AptAwful>awful</XP_AptAwful>
+  <XP_AptPoor>poor</XP_AptPoor>
+  <XP_AptGood>good</XP_AptGood>
+  <XP_AptGreat>great</XP_AptGreat>
+  <XP_DropsPassion>drops passion</XP_DropsPassion>
+  <XP_AddsPassion>adds passion</XP_AddsPassion>
+  <XP_PassionOnlySkill>{0}: {1}</XP_PassionOnlySkill>
+  <XP_ColName>Name</XP_ColName>
+  <XP_ColAge>Age</XP_ColAge>
+  <XP_ColTraits>Traits</XP_ColTraits>
+  <XP_ColXeno>Xenotype</XP_ColXeno>
+  <XP_ColLost>Passions lost</XP_ColLost>
+  <XP_Tough>Tough</XP_Tough>
+  <XP_Nimble>Nimble</XP_Nimble>
+  <XP_ExcludeTip>Exclude this colonist from the list.</XP_ExcludeTip>
+  <XP_IncludeTip>Include this colonist again.</XP_IncludeTip>
+  <XP_XenogenesReplaced>{0} existing xenogenes will be replaced</XP_XenogenesReplaced>
+  <XP_NameTip>Click to show this colonist on the card (in the Work tab it also selects and jumps to them). Click the header to sort.</XP_NameTip>
+  <XP_Before>before</XP_Before>
+  <XP_After>after</XP_After>
+  <XP_Level>lvl {0}</XP_Level>
+  <XP_Disabled>incapable</XP_Disabled>
+  <XP_PassionNone>no passion</XP_PassionNone>
+  <XP_PassionMinor>passion</XP_PassionMinor>
+  <XP_PassionMajor>burning passion</XP_PassionMajor>
+  <XP_LostTip>Number of skills whose passion would drop. In brackets: total level change of skills that keep a passion.</XP_LostTip>
+  <XP_NoColonists>No colonists match the filters.</XP_NoColonists>
+  <XP_Traits>Traits</XP_Traits>
+  <XP_OpenSkillTable>Skill table</XP_OpenSkillTable>
+  <XP_SkillTableTitle>Colonist skills</XP_SkillTableTitle>
+  <XP_OpenCard>Colonist card</XP_OpenCard>
+  <XP_ModName>Colonist Skill Compare</XP_ModName>
+  <XP_AutoOpenCard>Open colonist comparison automatically with the gene assembler</XP_AutoOpenCard>
+  <XP_AutoOpenCardTip>Shows one colonist's character card beside the xenogerm dialog. Pick the colonist from the list at the top.</XP_AutoOpenCardTip>
+  <XP_NoCandidates>No colonists match the filters.</XP_NoCandidates>
+  <XP_NoChanges>No changes</XP_NoChanges>
+  <XP_CardApplied>With selected genes:</XP_CardApplied>
+  <XP_PassionsLostN>passions lost {0}</XP_PassionsLostN>
+  <XP_CandLabel>{0} ({1}) – passions lost {2}</XP_CandLabel>
+  <XP_CardSkillTip>With the selected genes: level {0} → {1}, passion {2} → {3}</XP_CardSkillTip>
+  <XP_CardPreview>Show gene changes on the character card</XP_CardPreview>
+  <XP_CardPreviewTip>Draws after-implant levels and lost passions into the card's skill bars. Turn off if another mod changes how skill rows look and they conflict; the card then shows plain rows, and only the passion-loss count above the card shows the change.</XP_CardPreviewTip>
+  <XP_HasXenogenes>{0} xenogenes</XP_HasXenogenes>
+</LanguageData>
