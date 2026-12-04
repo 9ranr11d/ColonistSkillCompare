@@ -51,7 +51,7 @@ namespace ColonistSkillCompare
         public ColonistSkillCompareMod(ModContentPack content) : base(content)
         {
             Settings = GetSettings<ColonistSkillCompareSettings>();
-            new Harmony("9ranr11d.ColonistSkillCompare").PatchAll();
+            new Harmony("9ranr11d.ColonistSkillCompare").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override string SettingsCategory() => "XP_ModName".Translate();
