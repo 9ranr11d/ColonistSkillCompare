@@ -204,7 +204,6 @@ namespace ColonistSkillCompare
             float x = inRect.x;
             if (!Overview)
             {
-                DoCheck(ref x, y, "XP_Age20".Translate(), ref s.age20);
                 DoCheck(ref x, y, "XP_BaselineOnly".Translate(), ref s.baselineOnly);
             }
             DoCheck(ref x, y, "XP_ShowExcluded".Translate(), ref s.showExcluded);

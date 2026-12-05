@@ -26,8 +26,7 @@ namespace ColonistSkillCompare
                 if (p == null || p.Destroyed || !p.RaceProps.Humanlike || p.skills == null || p.genes == null) continue;
                 bool ex = s.excluded.Contains(ExKey(p));
                 if (ex && !s.showExcluded) continue;
-                if (overview) { if (p.DevelopmentalStage.Baby()) continue; }
-                else if (s.age20 && p.ageTracker.AgeBiologicalYearsFloat < 20f) continue;
+                if (p.DevelopmentalStage.Baby()) continue;
                 if (!overview && s.baselineOnly && p.genes.Xenogenes.Count > 0) continue;
                 yield return p;
             }
@@ -41,12 +40,18 @@ namespace ColonistSkillCompare
                 ((tough != null && p.story.traits.HasTrait(tough)) || (nimble != null && p.story.traits.HasTrait(nimble)));
         }
 
-        // 열정 손실 적은 순 -> 강인/민첩 먼저 -> 나이 많은 순
+        // 카드 목록 순서 = 화면 위 정착민 막대(초상화) 순서. 막대에 없는 사람(카라반 등)은 뒤에 이름순
+        public static List<Pawn> BarOrder(IEnumerable<Pawn> pawns)
+        {
+            var bar = Verse.Find.ColonistBar?.GetColonistsInOrder();
+            var idx = new Dictionary<Pawn, int>();
+            if (bar != null) for (int i = 0; i < bar.Count; i++) if (!idx.ContainsKey(bar[i])) idx[bar[i]] = i;
+            return pawns.OrderBy(p => idx.TryGetValue(p, out int i) ? i : int.MaxValue).ThenBy(p => p.LabelShort).ToList();
+        }
+
         public static List<PawnResult> Ranked(List<GeneDef> selected, int hash)
         {
-            return Candidates(false).Select(p => GeneImpact.Get(p, selected, hash, Skills))
-                .OrderBy(r => r.passionsLost).ThenBy(r => IsTN(r.pawn) ? 0 : 1)
-                .ThenBy(r => -r.pawn.ageTracker.AgeBiologicalYearsFloat).ToList();
+            return BarOrder(Candidates(false)).Select(p => GeneImpact.Get(p, selected, hash, Skills)).ToList();
         }
     }
 
@@ -167,9 +172,8 @@ namespace ColonistSkillCompare
             RefreshSelected();
             if (Overview)
             {
-                rows = CandidateUtil.Candidates(true)
-                    .Where(p => !ColonistSkillCompareMod.Settings.excluded.Contains(CandidateUtil.ExKey(p)))
-                    .OrderBy(p => p.LabelShort)
+                rows = CandidateUtil.BarOrder(CandidateUtil.Candidates(true)
+                    .Where(p => !ColonistSkillCompareMod.Settings.excluded.Contains(CandidateUtil.ExKey(p))))
                     .Select(p => new PawnResult { pawn = p }).ToList();
                 var sel = Verse.Find.Selector.SingleSelectedThing as Pawn;
                 if (sel != null && sel != lastFollowed && rows.Any(r => r.pawn == sel)) chosen = sel;
@@ -250,12 +254,13 @@ namespace ColonistSkillCompare
             var cardR = new Rect(inRect.x, inRect.y + HeaderH + 2f, cs.x, cs.y);
             CardPreview.pawn = pawn;
             CardPreview.result = (!Overview && selected.Count > 0) ? current : null;
+            CardPreview.genes = CardPreview.result != null ? selected : null;
             try { CharacterCardUtility.DrawCharacterCard(cardR, pawn); }
             catch (Exception e)
             {
                 if (!errLogged) { errLogged = true; Log.Warning("[ColonistSkillCompare] DrawCharacterCard failed: " + e); }
             }
-            finally { CardPreview.pawn = null; CardPreview.result = null; }
+            finally { CardPreview.pawn = null; CardPreview.result = null; CardPreview.genes = null; }
             Text.Font = GameFont.Small;
             Text.Anchor = TextAnchor.UpperLeft;
             GUI.color = Color.white;

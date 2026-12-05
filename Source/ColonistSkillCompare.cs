@@ -9,7 +9,6 @@ namespace ColonistSkillCompare
 {
     public class ColonistSkillCompareSettings : ModSettings
     {
-        public bool age20 = true;
         public bool baselineOnly = false;
         public bool showExcluded = false;
         public HashSet<string> excluded = new HashSet<string>();
@@ -22,7 +21,6 @@ namespace ColonistSkillCompare
 
         public override void ExposeData()
         {
-            Scribe_Values.Look(ref age20, "age20", true);
             Scribe_Values.Look(ref baselineOnly, "baselineOnly", false);
             Scribe_Values.Look(ref showExcluded, "showExcluded", false);
             Scribe_Values.Look(ref winX, "winX", 0f);

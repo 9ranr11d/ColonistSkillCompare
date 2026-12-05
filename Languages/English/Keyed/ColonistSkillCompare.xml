@@ -2,7 +2,6 @@
 <LanguageData>
   <XP_OpenCompare>Compare colonists</XP_OpenCompare>
   <XP_WindowTitle>Colonist skill comparison</XP_WindowTitle>
-  <XP_Age20>Age 20+</XP_Age20>
   <XP_BaselineOnly>Baseliners only</XP_BaselineOnly>
   <XP_ShowExcluded>Show excluded</XP_ShowExcluded>
   <XP_Summary>Selected genes: {0}</XP_Summary>

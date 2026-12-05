@@ -2,7 +2,6 @@
 <LanguageData>
   <XP_OpenCompare>정착민 비교</XP_OpenCompare>
   <XP_WindowTitle>정착민 기술 비교</XP_WindowTitle>
-  <XP_Age20>20세 이상</XP_Age20>
   <XP_BaselineOnly>기본인만</XP_BaselineOnly>
   <XP_ShowExcluded>제외한 사람 보기</XP_ShowExcluded>
   <XP_Summary>선택한 유전자: {0}</XP_Summary>

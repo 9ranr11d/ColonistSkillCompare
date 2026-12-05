@@ -12,6 +12,7 @@ namespace ColonistSkillCompare
     {
         public static Pawn pawn;
         public static PawnResult result;
+        public static List<GeneDef> genes; // 조합 창에서 고른 유전자 (result 와 같이 켜짐)
     }
 
     [HarmonyPatch(typeof(SkillUI), nameof(SkillUI.DrawSkill), new[] { typeof(SkillRecord), typeof(Rect), typeof(SkillUI.SkillDrawMode), typeof(string) })]
